@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #111827;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 16px;
+}
+
+.game-wrapper {
+  display: inline-flex;
+  gap: 16px;
+  padding: 16px;
+  background: #020617;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+#board {
+  background: #020617;
+  border: 2px solid #1f2937;
+}
+
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.info {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.controls {
+  text-align: left;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+button#restart {
+  margin-top: 16px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button#restart:hover {
+  background: #1d4ed8;
+}

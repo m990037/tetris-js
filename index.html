@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>テトリス</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>テトリス</h1>
+    <div class="game-wrapper">
+      <canvas id="board" width="240" height="480"></canvas>
+      <div class="side-panel">
+        <div class="info">
+          <div>スコア: <span id="score">0</span></div>
+          <div>ライン: <span id="lines">0</span></div>
+          <div>レベル: <span id="level">1</span></div>
+        </div>
+        <div class="controls">
+          <h2>操作</h2>
+          <ul>
+            <li>← → : 移動</li>
+            <li>↑ : 回転</li>
+            <li>↓ : ソフトドロップ</li>
+            <li>スペース : ハードドロップ</li>
+          </ul>
+        </div>
+        <button id="restart">リスタート</button>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
